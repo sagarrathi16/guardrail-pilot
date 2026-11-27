@@ -1,0 +1,95 @@
+/* Google Material 3 Expressive Tonal Theme (Light Default + Dark Mode Switch) */
+
+:root,
+:root[data-theme="light"] {
+  --md-bg: #f6f8fc;
+  --md-surface: #ffffff;
+  --md-surface-container-low: #f0f4f9;
+  --md-surface-container: #e9eef6;
+  --md-surface-container-high: #dde3ea;
+  --md-outline-variant: rgba(116, 119, 117, 0.2);
+
+  --md-text: #1f1f1f;
+  --md-text-secondary: #444746;
+  --md-text-muted: #5f6368;
+
+  --md-primary: #0b57d0;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #d3e3fd;
+  --md-on-primary-container: #041e49;
+
+  --md-error: #b3261e;
+  --md-on-error: #ffffff;
+  --md-error-container: #f9dedc;
+  --md-on-error-container: #410e0b;
+
+  --md-success: #146c2e;
+  --md-success-container: #c4eed0;
+  --md-on-success-container: #072711;
+
+  --md-warning: #8c5000;
+  --md-warning-container: #feefc3;
+  --md-on-warning-container: #3d2200;
+
+  --md-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.03);
+  --md-shadow-md: 0 2px 6px rgba(15, 23, 42, 0.06), 0 6px 20px rgba(15, 23, 42, 0.04);
+
+  --series-control: #5f6368;
+  --series-a: #0b57d0;
+  --series-b: #e37400;
+  --chart-grid: rgba(95, 99, 104, 0.14);
+  --chart-zero: #444746;
+
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, ui-monospace, monospace;
+
+  --shape-full: 9999px;
+  --shape-xl: 28px;
+  --shape-lg: 20px;
+  --shape-md: 14px;
+  --shape-sm: 10px;
+
+  --focus-ring: 0 0 0 2px var(--md-bg), 0 0 0 4px var(--md-primary);
+}
+
+:root[data-theme="dark"] {
+  --md-bg: #111318;
+  --md-surface: #1b1f27;
+  --md-surface-container-low: #171a21;
+  --md-surface-container: #222631;
+  --md-surface-container-high: #2b303d;
+  --md-outline-variant: rgba(196, 199, 197, 0.14);
+
+  --md-text: #e3e3e3;
+  --md-text-secondary: #c4c7c5;
+  --md-text-muted: #9aa0a6;
+
+  --md-primary: #a8c7fa;
+  --md-on-primary: #062e6f;
+  --md-primary-container: #0842a0;
+  --md-on-primary-container: #d3e3fd;
+
+  --md-error: #f2b8b5;
+  --md-on-error: #601410;
+  --md-error-container: #5c1917;
+  --md-on-error-container: #f9dedc;
+
+  --md-success: #81c995;
+  --md-success-container: #133b22;
+  --md-on-success-container: #c4eed0;
+
+  --md-warning: #fdd663;
+  --md-warning-container: #4a3208;
+  --md-on-warning-container: #feefc3;
+
+  --md-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.22);
+  --md-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.28);
+
+  --series-control: #9aa0a6;
+  --series-a: #8ab4f8;
+  --series-b: #fcad70;
+  --chart-grid: rgba(227, 227, 227, 0.1);
+  --chart-zero: #c4c7c5;
+
+  --focus-ring: 0 0 0 2px var(--md-bg), 0 0 0 4px var(--md-primary);
+}

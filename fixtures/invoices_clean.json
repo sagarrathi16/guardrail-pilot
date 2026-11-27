@@ -1,0 +1,98 @@
+[
+  {
+    "invoice_id": "INV-1001",
+    "vendor_name": "Acme Cloud Infrastructure",
+    "amount": 1250.00,
+    "currency": "USD",
+    "due_date": "2026-12-15",
+    "line_items": ["Kubernetes worker nodes", "Managed TLS ingress"]
+  },
+  {
+    "invoice_id": "INV-1002",
+    "vendor_name": "Razorpay Enterprise Services",
+    "amount": 48500.50,
+    "currency": "INR",
+    "due_date": "2026-12-20",
+    "line_items": ["UPI settlement fees", "Instant payout SLA addon"]
+  },
+  {
+    "invoice_id": "INV-1003",
+    "vendor_name": "BlueRidge Logistics GmbH",
+    "amount": 3290.75,
+    "currency": "EUR",
+    "due_date": "2026-12-18",
+    "line_items": ["Cold-chain freight leg", "Customs brokerage"]
+  },
+  {
+    "invoice_id": "INV-1004",
+    "vendor_name": "Thames Analytics Ltd",
+    "amount": 890.00,
+    "currency": "GBP",
+    "due_date": "2026-12-22",
+    "line_items": ["Monthly warehouse sync", "Audit retention"]
+  },
+  {
+    "invoice_id": "INV-1005",
+    "vendor_name": "Deccan Cold Storage Pvt Ltd",
+    "amount": 19400.00,
+    "currency": "INR",
+    "due_date": "2026-12-19",
+    "line_items": ["Zone-B chiller bay", "Backup generator tariff"]
+  },
+  {
+    "invoice_id": "INV-1006",
+    "vendor_name": "Pacific Fiber Telecom",
+    "amount": 640.25,
+    "currency": "USD",
+    "due_date": "2026-12-28",
+    "line_items": ["Dedicated 10G circuit"]
+  },
+  {
+    "invoice_id": "INV-1007",
+    "vendor_name": "Nordic Security Labs",
+    "amount": 2150.00,
+    "currency": "EUR",
+    "due_date": "2026-12-30",
+    "line_items": ["SOC2 continuous monitoring", "Pen-test revalidation"]
+  },
+  {
+    "invoice_id": "INV-1008",
+    "vendor_name": "Atlas Steel Fasteners",
+    "amount": 1120.40,
+    "currency": "USD",
+    "due_date": "2026-12-14",
+    "line_items": ["M8 titanium bolts batch", "Galvanized washers"]
+  },
+  {
+    "invoice_id": "INV-1009",
+    "vendor_name": "Bengaluru Packaging Works",
+    "amount": 14800.00,
+    "currency": "INR",
+    "due_date": "2026-12-21",
+    "line_items": ["Corrugated cartons 5-ply", "Thermal barcode labels"]
+  },
+  {
+    "invoice_id": "INV-1010",
+    "vendor_name": "Metro Fleet Leasing",
+    "amount": 1780.00,
+    "currency": "GBP",
+    "due_date": "2026-12-27",
+    "line_items": ["EV cargo van lease", "Telematics subscription"]
+  },
+  {
+    "invoice_id": "INV-1011",
+    "vendor_name": "Sunline Solar Maintenance",
+    "amount": 925.60,
+    "currency": "USD",
+    "due_date": "2026-12-16",
+    "line_items": ["Inverter diagnostics", "Rooftop array cleaning"]
+  },
+  {
+    "invoice_id": "INV-1012",
+    "vendor_name": "Vertex Observability Inc",
+    "amount": 3400.00,
+    "currency": "USD",
+    "due_date": "2026-12-25",
+    "line_items": ["APM span ingestion", "Synthetic canary probes"]
+  }
+]

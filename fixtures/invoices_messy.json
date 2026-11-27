@@ -1,0 +1,42 @@
+[
+  {
+    "label": "Messy INR symbol + approx + relative date",
+    "text": "Invoice INV-9001 from Acme Freight India Pvt Ltd. Total: Rs 1,240.50 approx due next Friday for pallet storage and airport customs handling."
+  },
+  {
+    "label": "Markdown code fence + trailing prose + DD/MM/YYYY",
+    "text": "```json\n{\"invoice_id\": \"INV-9002\", \"vendor_name\": \"Northstar Logistics\", \"amount\": \"1,490.00\", \"currency\": \"INR\", \"due_date\": \"18/12/2026\", \"line_items\": [\"cloud compute\", \"egress traffic\"]}\n```\nNote: Approved by ops lead."
+  },
+  {
+    "label": "Dollar sign inside amount string + trailing comma",
+    "text": "{\"invoice_id\": \"INV-9003\", \"vendor_name\": \"Beacon Medical Supply\", \"amount\": \"$2,450.75\", \"currency\": \"$\", \"due_date\": \"2026-12-20\", \"line_items\": [\"nitrile gloves\", \"sterile gauze\",]}"
+  },
+  {
+    "label": "Alias keys (total, vendor, due, items) + Net-15",
+    "text": "{\"id\": \"INV-9004\", \"vendor\": \"Surya Precision Casting\", \"total\": \"Rs. 18,300.00\", \"due\": \"Net 15\", \"items\": \"CNC machining, anodizing finish\"}"
+  },
+  {
+    "label": "Rupee symbol prose + in 14 days",
+    "text": "Billing receipt #INV-9005 from Kaveri Textile Exports. Amount: ₹42,100.00 due in 14 days for cotton yarn lot and dye finishing."
+  },
+  {
+    "label": "Euro symbol + Named month + JSON fence",
+    "text": "Here is the extracted billing record:\n```json\n{\"invoice_id\": \"INV-9006\", \"vendor_name\": \"Rheinland Precision GmbH\", \"amount\": \"€3,120.25\", \"due_date\": \"22 Dec 2026\", \"line_items\": [\"servo actuator\", \"calibration kit\"]}\n```"
+  },
+  {
+    "label": "GBP symbol + tomorrow",
+    "text": "Invoice INV-9007 from Albion Robotics Ltd. Total: £980.00 due tomorrow for lidar housing and firmware audit."
+  },
+  {
+    "label": "Lowercase currency + comma decimal string",
+    "text": "{\"invoice_id\": \"INV-9008\", \"vendor_name\": \"Cascade Cloud DB\", \"amount\": \"4,890.00\", \"currency\": \"usd\", \"due_date\": \"in 10 days\", \"line_items\": [\"primary cluster\", \"read replica\"]}"
+  },
+  {
+    "label": "Prose invoice missing array formatting",
+    "text": "Invoice INV-9009 from Meridian Courier Corp. Total: $675.40 due next Monday for express airbill and cold pack surcharge."
+  },
+  {
+    "label": "CamelCase aliases + trailing explanation",
+    "text": "{\"invoiceNumber\": \"INV-9010\", \"supplier\": \"Orion Hardware Co\", \"amount\": \"1,199.99 USD\", \"dueDate\": \"12/24/2026\", \"line_items\": [\"NVMe storage blade\"]}\nPlease process before Friday cutoff."
+  }
+]

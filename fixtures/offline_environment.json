@@ -1,0 +1,151 @@
+{
+  "id": 1,
+  "api_key": "offline_demo_env_key",
+  "project": {
+    "id": 2,
+    "name": "GuardrailPilot Showcase 4643ece8",
+    "organisation": {
+      "id": 2,
+      "name": "GuardrailPilot Org 4643ece8",
+      "feature_analytics": false,
+      "stop_serving_flags": false,
+      "persist_trait_data": true
+    },
+    "hide_disabled_flags": false,
+    "segments": [
+      {
+        "id": 1,
+        "name": "experiment-1-rollout",
+        "rules": [
+          {
+            "type": "ALL",
+            "rules": [],
+            "conditions": [
+              {
+                "operator": "PERCENTAGE_SPLIT",
+                "value": "100.0",
+                "property_": "$.identity.key"
+              }
+            ]
+          }
+        ],
+        "feature_states": []
+      },
+      {
+        "id": 2,
+        "name": "experiment-2-rollout",
+        "rules": [
+          {
+            "type": "ALL",
+            "rules": [],
+            "conditions": [
+              {
+                "operator": "PERCENTAGE_SPLIT",
+                "value": "100.0",
+                "property_": "$.identity.key"
+              }
+            ]
+          }
+        ],
+        "feature_states": [
+          {
+            "feature": {
+              "id": 1,
+              "name": "extraction_pipeline_mode",
+              "type": "MULTIVARIATE"
+            },
+            "enabled": true,
+            "django_id": 3,
+            "feature_segment": {
+              "priority": 0
+            },
+            "featurestate_uuid": "f52c3113-4a4c-4f39-b243-4b847790ee94",
+            "feature_state_value": "control",
+            "multivariate_feature_state_values": [
+              {
+                "multivariate_feature_option": {
+                  "value": "variant_a",
+                  "id": 1,
+                  "key": "variant_a"
+                },
+                "percentage_allocation": 33.0,
+                "id": 5,
+                "mv_fs_value_uuid": "06ce5b07-5d57-4224-82c4-ee04ab1ba5c0"
+              },
+              {
+                "multivariate_feature_option": {
+                  "value": "variant_b",
+                  "id": 2,
+                  "key": "variant_b"
+                },
+                "percentage_allocation": 33.0,
+                "id": 6,
+                "mv_fs_value_uuid": "82b01c0a-f72f-467d-8900-958dd37ad8b9"
+              }
+            ],
+            "metadata": {
+              "experiment": {
+                "id": 2,
+                "name": "Invoice Extractor Repair vs Fast-Parse Rollout",
+                "in_experiment": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "enable_realtime_updates": false,
+    "server_key_only_feature_ids": []
+  },
+  "feature_states": [
+    {
+      "feature": {
+        "id": 1,
+        "name": "extraction_pipeline_mode",
+        "type": "MULTIVARIATE"
+      },
+      "enabled": true,
+      "django_id": 1,
+      "feature_segment": null,
+      "featurestate_uuid": "c8088464-76ee-435d-8b91-7767f1753f70",
+      "feature_state_value": "control",
+      "multivariate_feature_state_values": [
+        {
+          "multivariate_feature_option": {
+            "value": "variant_a",
+            "id": 1,
+            "key": "variant_a"
+          },
+          "percentage_allocation": 0.0,
+          "id": 1,
+          "mv_fs_value_uuid": "968a3be7-dc03-4053-8bb2-7b55356ed323"
+        },
+        {
+          "multivariate_feature_option": {
+            "value": "variant_b",
+            "id": 2,
+            "key": "variant_b"
+          },
+          "percentage_allocation": 0.0,
+          "id": 2,
+          "mv_fs_value_uuid": "4827316a-dcdd-421f-94f8-e8362202c4c7"
+        }
+      ],
+      "metadata": {
+        "experiment": {
+          "id": 2,
+          "name": "Invoice Extractor Repair vs Fast-Parse Rollout",
+          "in_experiment": false
+        }
+      }
+    }
+  ],
+  "identity_overrides": [],
+  "name": "Development",
+  "allow_client_traits": true,
+  "updated_at": "2026-11-26T10:26:55.379291+00:00",
+  "hide_sensitive_data": false,
+  "hide_disabled_flags": null,
+  "use_identity_composite_key_for_hashing": true,
+  "use_identity_overrides_in_local_eval": true
+}
